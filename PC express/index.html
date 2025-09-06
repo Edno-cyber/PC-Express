@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC Express</title>
+    <style>
+        /* Estilo Geral */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+        /* Estilo do Cabeçalho */
+        header {
+            background-color: #333;
+            color: #fff;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            margin: 0;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 20px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+        }
+
+        nav ul li a:hover {
+            color: #ff9900;
+            text-decoration: underline;
+        }
+
+        /* Estilo do Banner */
+        .banner {
+            width: 100%;
+            height: 300px;
+            background-color: #ccc;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 30px;
+            overflow: hidden;
+        }
+
+        .banner img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Estilo da Grade de Produtos */
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .product-item {
+            background-color: #fff;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+        }
+
+        .product-item:hover {
+            transform: scale(1.05);
+        }
+
+        .product-item img {
+            width: 100%;
+            height: 200px;  /* altura fixa */
+            object-fit: cover; /* corta sem distorcer */
+            border-radius: 8px;
+        }
+
+        .product-item a {
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        .product-item p {
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        /* Estilo do Rodapé */
+        footer {
+            background-color: #222;
+            color: #ddd;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>PC Express</h1>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="banner">
+        <img src="https://explorercomputadores.com/explorer-novo/wp-content/uploads/2020/06/BANNER-VENDA-COMPUTADORES.jpg" alt="Banner da Empresa">
+    </div>
+
+    <div class="product-grid">
+        <div class="product-item">
+            <a href="https://www.pichau.com.br/computador-pichau-gamer-ryzen-5-4600g-geforce-gtx-1660-16gb-ssd-480gb-500w" target="_blank">
+                <img src="https://media.pichau.com.br/media/catalog/product/cache/2f958555330323e505eba7ce930bdf27/a/-/a-pc-narok-preto-gpu-m-002_4_4.jpg" alt="PC Gamer">
+                <p>PC Gamer Ryzen 5 + GTX 1660</p>
+            </a>
+        </div>
+        <div class="product-item">
+            <a href="https://www.amazon.com.br/dp/B0CFK6J5CQ" target="_blank">
+                <img src="https://m.media-amazon.com/images/I/81p1L85KinL._AC_SL1500_.jpg" alt="Notebook Dell">
+                <p>Notebook Dell Inspiron i5</p>
+            </a>
+        </div>
+        <div class="product-item">
+            <a href="https://www.lg.com/br/monitores/lg-24ml600m-b" target="_blank">
+                <img src="https://www.lg.com/content/dam/channel/wcms/br/images/monitores/24ml600m-b_awzm_essp_br_c/gallery/1100-x-730-01v-2.jpg" alt="Monitor LG">
+                <p>Monitor LG 24" Full HD</p>
+            </a>
+        </div>
+        <div class="product-item">
+            <a href="https://www.kabum.com.br/produto/113775/teclado-mecanico-gamer-redragon-kumara-rgb-abnt2-switch-outemu-blue" target="_blank">
+                <img src="https://61507.cdn.simplo7.net/static/61507/sku/eletronicos-teclado-teclado-mouse-mecanico-abnt2-gamer-rgb-led-switch-blue-be-k1-luuk-young-1638545617266.jpg" alt="Teclado Mecânico">
+                <p>Teclado Mecânico Gamer RGB</p>
+            </a>
+        </div>
+        <div class="product-item">
+            <a href="https://www.kabum.com.br/produto/129368/mouse-gamer-logitech-g403-hero-rgb-16000-dpi" target="_blank">
+                <img src="https://maximusinfo.com.br/wp-content/uploads/2021/07/02-2.png" alt="Mouse Gamer">
+                <p>Mouse Gamer 7200 DPI RGB</p>
+            </a>
+        </div>
+        <div class="product-item">
+            <a href="https://www.kabum.com.br/produto/112572/headset-gamer-hyperx-cloud-stinger-core" target="_blank">
+                <img src="https://down-br.img.susercontent.com/file/br-11134207-7qukw-lisx62y0x5f46c" alt="Headset Gamer">
+                <p>Headset Gamer com Microfone</p>
+            </a>
+        </div>
+        <div class="product-item">
+            <a href="https://www.kabum.com.br/produto/85198/ssd-kingston-a400-480gb-sata-iii" target="_blank">
+                <img src="https://images.kabum.com.br/produtos/fotos/85198/85198_1484306114_gg.jpg" alt="SSD Kingston">
+                <p>SSD Kingston 480GB</p>
+            </a>
+        </div>
+        <div class="product-item">
+            <a href="https://www.magazineluiza.com.br/placa-de-video-asus-geforce-rtx-3060-12gb-gddr6/p/228146800/in/pvga/" target="_blank">
+                <img src="https://a-static.mlcdn.com.br/800x600/placa-de-video-asus-geforce-rtx-3060-12gb-gddr6-192-bits-tuf-gaming-tufrtx3060o12gg/magazineluiza/228146800/81d9d4401cbbca515ab31ff4cc8c307a.jpg" alt="Placa de Vídeo RTX 3060">
+                <p>Placa de Vídeo RTX 3060 12GB</p>
+            </a>
+        </div>
+        <div class="product-item">
+            <a href="https://www.kabum.com.br/produto/147442/cadeira-gamer-dt3sports-gtx-black" target="_blank">
+                <img src="https://moveissupremo.com.br/wp-content/uploads/2022/04/103.png" alt="Cadeira Gamer">
+                <p>Cadeira Gamer Reclinável</p>
+            </a>
+        </div>
+    </div>
+
+    <footer>
+        <p>Telefone: (11) 1234-5678 | Endereço: Rua das Flores, nº 123, Bairro Centro, São Paulo - SP</p>
+    </footer>
+
+</body>
+</html>
